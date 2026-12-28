@@ -7,7 +7,7 @@
 * Stripe account [for API keys](https://dashboard.stripe.com/apikeys)
 
 #### Cloning and initial setup:
-1. ```git clone [placeholder]```
+1. ```git clone [https://github.com/wanting9474-beep/stripe-bookstore.git]```
 2. Update the values listed in `application-example.properties` under *src/main/resource* file and rename it to `application.properties`
 3. Update the Publishable API key in `checkout.js`
 4. Configure the [acceptable payment methods](https://dashboard.stripe.com/settings/payment_methods)
