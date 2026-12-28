@@ -29,6 +29,7 @@ This application demonstrates the capability to
 * display a confirmation of purchase with the amount charged and Stripe Payment Intent ID (starts with pi_) of the payment.
 
 ####High Level Architecture Diagram:
+
 ![Stripe Simple Chart](Stripe%20Diagram%202.drawio.png)
 1. *checkout.js ---> BookController*: Sends HTTP requests to backend endpoints to 
    - retrieve selected book's details (hardcoded data to simulate DB)
