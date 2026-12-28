@@ -1,19 +1,19 @@
 # Getting Started
 
 ### 1. Build, Configuration & Setup
-####Prerequisites:
+#### Prerequisites:
 * Java 21
 * Maven 3.6.3
 * Stripe account [for API keys](https://dashboard.stripe.com/apikeys)
 
-####Cloning and initial setup:
+#### Cloning and initial setup:
 1. ```git clone [placeholder]```
 2. Update the values listed in `application-example.properties` under *src/main/resource* file and rename it to `application.properties`
 3. Update the Publishable API key in `checkout.js`
 4. Configure the [acceptable payment methods](https://dashboard.stripe.com/settings/payment_methods)
 
 
-####Build and run the application:
+#### Build and run the application:
 1. Run the following command at the project root directory `mvn clean install`
 2. Start the Spring Boot application `mvn spring-boot:run`
 3. Access the application through browser at http://localhost:8080
@@ -28,7 +28,7 @@ This application demonstrates the capability to
 * checkout and complete the payment using Stripe Payment Element
 * display a confirmation of purchase with the amount charged and Stripe Payment Intent ID (starts with pi_) of the payment.
 
-####High Level Architecture Diagram:
+#### High Level Architecture Diagram:
 
 ![Stripe Simple Chart](Stripe%20Diagram%202.drawio.png)
 1. *checkout.js ---> BookController*: Sends HTTP requests to backend endpoints to 
