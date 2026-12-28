@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layouts/main :: layout(~{::#content})}">
+<body>
+<div id="content">
+<main>
+  <div class="mt-40 text-center text-success">
+    <h1>
+      <i class="far fa-check-circle"></i> 
+      Success!
+    </h1>
+  </div>
+  <div class="mt-40 text-center">
+
+    <div class="mt-20 text-center text-secondary border-placeholder">
+<!--      Add details about the payment here!-->
+      <h4>Amount Paid : $ <span class="amount" th:data-amount="${amount}"></span></h4>
+      <h4>Payment Intent ID : <span th:text="${id}"></span></h4>
+    </div>
+  </div>
+
+</main>
+</div>
+</body>
+</html>
